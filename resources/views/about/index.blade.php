@@ -48,7 +48,7 @@
         <h2 class="text-3xl md:text-4xl mb-4">Vrijwillige engagementen</h2>
 
         <p class="mb-6 leading-relaxed">
-            Ook in mijn vrije tijd beoefen ik mijn passie. Als bestuurder van De Landgenoten, het Vlaams Woningfonds en lid van de Algemene Vergadering van Sportpret vzw blijf ik op alle niveau's betrokken in het werkveld van non-profit organisaties.
+            Ook in mijn vrije tijd beoefen ik mijn passie. Als bestuurder van De Landgenoten en het Vlaams Woningfonds blijf ik op alle niveau's betrokken in het werkveld van non-profit organisaties.
         </p>
     </div>
 
