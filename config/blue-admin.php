@@ -18,6 +18,11 @@ return [
         'family' => 'Sofia Sans',
     ],
 
+    // Impersonation is intentionally disabled. An empty middleware list keeps the package
+    // from falling back to an admin middleware alias if one is registered later.
+    'login_as_route_middleware' => [],
+    'login_as_enabled_in_production' => false,
+
     'filepond_temporary_files_disk' => 'local',
     'filepond_temporary_files_path' => 'filepond',
 
